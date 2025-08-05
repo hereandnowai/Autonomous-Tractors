@@ -1,0 +1,6 @@
+{
+  "name": "Autonomous Tractors",
+  "description": "An application to control and monitor autonomous tractors for farming. It uses AI and GPS-based path planning to automate tasks like plowing, seeding, and spraying, allowing farmers to schedule operations, view real-time tractor status, and optimize routes.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
